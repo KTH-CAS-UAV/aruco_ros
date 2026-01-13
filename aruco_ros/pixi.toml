@@ -1,0 +1,19 @@
+[package.build.backend]
+channels = [
+  "https://prefix.dev/pixi-build-backends",
+  "https://prefix.dev/conda-forge",
+]
+name = "pixi-build-ros"
+version = "*"
+
+[package.host-dependencies]
+ros-jazzy-aruco = { path = "../aruco" }
+ros-jazzy-aruco-msgs = { path = "../aruco_msgs" }
+
+[package.build-dependencies]
+ros-jazzy-aruco = { path = "../aruco" }
+ros-jazzy-aruco-msgs = { path = "../aruco_msgs" }
+
+[package.run-dependencies]
+ros-jazzy-aruco = { path = "../aruco" }
+ros-jazzy-aruco-msgs = { path = "../aruco_msgs" }
