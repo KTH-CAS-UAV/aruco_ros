@@ -7,6 +7,7 @@ version = "*"
 
 [package.host-dependencies]
 ros2-distro-mutex = ">=0.13,<0.14"
+eigen = ">=3.4,<4"
 
 [package.build-dependencies]
 ros2-distro-mutex = ">=0.13,<0.14"

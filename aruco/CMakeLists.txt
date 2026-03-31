@@ -45,10 +45,9 @@ target_include_directories(
   ${PROJECT_NAME}
   SYSTEM PUBLIC
   ${OpenCV_INCLUDE_DIRS}
-  ${EIGEN3_INCLUDE_DIRS}
 )
 
-target_link_libraries(${PROJECT_NAME} ${OpenCV_LIBRARIES})
+target_link_libraries(${PROJECT_NAME} ${OpenCV_LIBRARIES} Eigen3::Eigen)
 
 #############
 ## Install ##
